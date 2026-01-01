@@ -7,6 +7,6 @@ Features
 - Responsive layout
 - Modern design
 
-- Technologies Used
+ Technologies Used
 - HTML
 - CSS
